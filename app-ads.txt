@@ -571,6 +571,7 @@ video.unrulymedia.com, 906352066, RESELLER
 videoheroes.tv, 212450, RESELLER, 064bc410192443d8
 visoon.de, 64393, RESELLER
 vungle.com, 6b1ca04b534cefa69b8e6adb, DIRECT, c107d686becd2d77
+liftoff.ai, 6b1ca04b534cefa69b8e6adb, DIRECT, c107d686becd2d77
 xandr.com, 13293, RESELLER, f5ab79cb980f11d1
 xandr.com, 13955, RESELLER, f5ab79cb980f11d1
 xandr.com, 15278, RESELLER, f5ab79cb980f11d1
